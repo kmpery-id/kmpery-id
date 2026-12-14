@@ -21,12 +21,12 @@ Mahasiswa yang suka mengubah masalah sehari-hari menjadi aplikasi web: dari penc
 
 ---
 
-### 📦 [Aplikasi Stok Opname & Inventaris](https://github.com/kmpery-id/stok-opname-pwa)
-<a href="https://github.com/kmpery-id/stok-opname-pwa"><img src="https://raw.githubusercontent.com/kmpery-id/stok-opname-pwa/main/screenshots/opname.png" width="600" alt="Stok Opname"></a>
+### 📦 [siGudang: Stok Opname Offline di HP](https://github.com/kmpery-id/sigudang)
+<a href="https://github.com/kmpery-id/sigudang"><img src="https://raw.githubusercontent.com/kmpery-id/sigudang/main/screenshots/input-so.png" width="600" alt="siGudang"></a>
 
-Hitung stok gudang dengan **scan barcode lewat kamera HP**, import/export Excel, pencarian barang cepat, dan bisa dipasang seperti aplikasi (PWA).
-<br>`React` `TypeScript` `Tailwind` `Fastify` `SQLite` `PWA`
-<br>▶️ **[Coba Demo](https://kmpery-id.github.io/stok-opname-pwa/)** · 👉 [Lihat project](https://github.com/kmpery-id/stok-opname-pwa)
+Hitung stok gudang langsung dari HP: **scan barcode/SN**, ketik jumlah, dan selisih langsung terlihat. Database SQLite berjalan **di dalam browser**, jadi tetap jalan tanpa internet dan tanpa server. Hasil beberapa petugas bisa dikirim lewat WhatsApp/AirDrop lalu digabung.
+<br>`React` `TypeScript` `Tailwind` `SQLite WASM` `PWA` `Offline-first`
+<br>▶️ **[Buka Aplikasi](https://wasm-so.vercel.app)** · 👉 [Lihat project](https://github.com/kmpery-id/sigudang)
 
 <br>
 
